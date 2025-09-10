@@ -66,8 +66,7 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variable files
-.env
-.env.*
+/backend/.env
 !.env.example
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -99,10 +98,10 @@ dist
 .svelte-kit/
 
 # vitepress build output
-**/.vitepress/dist
+/.vitepress/dist
 
 # vitepress cache directory
-**/.vitepress/cache
+/.vitepress/cache
 
 # Docusaurus cache and generated files
 .docusaurus
